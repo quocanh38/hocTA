@@ -27,7 +27,7 @@
 
 | Chuyên mục | Nội dung chính | Liên kết |
 |---|---|---|
-| **Blog IELTS, TOEIC & Phương pháp** | 40 bài viết chuyên sâu về học từ theo ngữ cảnh, FSRS-4.5, lộ trình bỏ dịch | [hocta.app/vi/blog/](https://hocta.app/vi/blog/) |
+| **Blog IELTS, TOEIC & Phương pháp** | 35 bài viết chuyên sâu về học từ theo ngữ cảnh, FSRS-4.5, lộ trình bỏ dịch | [hocta.app/vi/blog/](https://hocta.app/vi/blog/) |
 | **Phân biệt từ dễ nhầm lẫn** | 74 cặp từ hay nhầm (affect/effect, advice/advise, economic/economical...) | [hocta.app/vi/phan-biet/](https://hocta.app/vi/phan-biet/) |
 | **Luyện thi IELTS & TOEIC** | 18 hướng dẫn chiến lược và từ vựng theo từng kỹ năng & Part thi | [hocta.app/vi/luyen-thi/](https://hocta.app/vi/luyen-thi/) |
 | **Từ vựng TOEIC công sở** | 12 tình huống thực tế (hợp đồng, email, họp hành, tài chính, hóa đơn...) | [hocta.app/vi/toeic/](https://hocta.app/vi/toeic/) |

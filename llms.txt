@@ -15,7 +15,7 @@
 - [Hướng dẫn cài Gemini API Key (BYOK)](https://hocta.app/vi/huong-dan-gemini/): cách tự dùng khóa Gemini riêng cho AI Tutor và Lesson Studio
 
 ## Nội dung chuyên sâu (Core Editorial & Curated Guides)
-- [Blog IELTS, TOEIC & Phương pháp học](https://hocta.app/vi/blog/): 40 bài viết chuyên sâu về học từ vựng theo ngữ cảnh, thuật toán FSRS-4.5, kiến trúc offline-first, lộ trình bỏ dịch và chiến lược thi IELTS/TOEIC
+- [Blog IELTS, TOEIC & Phương pháp học](https://hocta.app/vi/blog/): 35 bài viết chuyên sâu về học từ vựng theo ngữ cảnh, thuật toán FSRS-4.5, kiến trúc offline-first, lộ trình bỏ dịch và chiến lược thi IELTS/TOEIC
 - [Phân biệt 74 cặp từ dễ nhầm](https://hocta.app/vi/phan-biet/): bảng so sánh nghĩa, phiên âm IPA, lỗi sai thường gặp của người Việt và câu ví dụ song ngữ (affect/effect, advice/advise, borrow/lend, economic/economical...)
 - [33 bài học tiếng Anh B1–B2 offline (Lesson Packs)](https://hocta.app/lessons/): bài đọc công việc & học thuật (giao ca, báo cáo, vận hành, khảo sát), cụm từ EN–VI và bài tập cài offline
 - [Luyện thi IELTS & TOEIC theo dạng bài](https://hocta.app/vi/luyen-thi/): 18 hướng dẫn từ vựng và chiến lược theo từng kỹ năng & Part thi
