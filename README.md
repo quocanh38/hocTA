@@ -42,6 +42,7 @@
 
 - **Dữ liệu từ điển mở**: OVDP Anh–Việt (MIT), WordNet 3.1 (Princeton), Simple English Wiktionary (CC BY-SA 4.0), CMUdict — xem chi tiết bản quyền tại [`NOTICE.md`](NOTICE.md).
 - **Markdown API cho AI Agents**: Toàn bộ các trang nội dung tinh hoa hỗ trợ header `Accept: text/markdown` (xem [`llms.txt`](llms.txt) và [Sitemap chính thức](https://hocta.app/sitemap.xml)).
+- **Dự án cá nhân**: HọcTA là dự án cá nhân của Nguyễn Quốc Anh, không phải sản phẩm hay dịch vụ của TMA Solutions. Nội dung do tác giả, người đang luyện IELTS, viết và duyệt; với tiêu chí chấm và định dạng đề, tài liệu chính thức của IELTS và ETS là nguồn cuối cùng.
 - **E-E-A-T & Thông tin chính thức**:
   - [Giới thiệu HọcTA](https://hocta.app/vi/gioi-thieu/)
   - [Tác giả — Nguyễn Quốc Anh](https://hocta.app/vi/tac-gia/)
