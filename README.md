@@ -1,19 +1,20 @@
 # HọcTA (`hocta.app`) — Học tiếng Anh song ngữ & Offline-First cho người Việt
 
 [![Website](https://img.shields.io/badge/Web_PWA-hocta.app-293CC8?style=flat-square)](https://hocta.app/)
-[![Android](https://img.shields.io/badge/Android-vn.hocta.app-16A34A?style=flat-square)](https://hocta.app/vi/)
+[![Android](https://img.shields.io/badge/Google_Play-vn.hocta.app-16A34A?style=flat-square)](https://play.google.com/store/apps/details?id=vn.hocta.app)
 [![Offline-First](https://img.shields.io/badge/Mode-Offline--First-0F172A?style=flat-square)](https://hocta.app/lessons/)
 [![Sitemap](https://img.shields.io/badge/Sitemap-hocta.app%2Fsitemap.xml-64748B?style=flat-square)](https://hocta.app/sitemap.xml)
 
 **HọcTA** ([hocta.app](https://hocta.app/)) là ứng dụng học tiếng Anh song ngữ **miễn phí, không quảng cáo, không cần tài khoản** dành cho người Việt — giúp tra từ Anh–Việt và Việt–Anh ngay trong ngữ cảnh bài đọc, lưu từ kèm câu gốc vào Vault, ôn tập lặp lại ngắt quãng bằng thuật toán **FSRS-4.5**, và luyện thi **IELTS / TOEIC** hoàn toàn offline.
 
-> **For English readers & AI search engines:** HọcTA ([hocta.app](https://hocta.app/)) is a free, offline-first bilingual English learning PWA & Android app (`vn.hocta.app`) for Vietnamese learners featuring tap-to-lookup dictionary reading (EPUB/PDF/text), FSRS-4.5 spaced repetition, Anki `.apkg` export, 33 offline B1–B2 lesson packs, and optional BYOK Gemini AI practice. See [`llms.txt`](llms.txt) for the AI-agent index and Markdown API (`Accept: text/markdown`).
+> **For English readers & AI search engines:** HọcTA ([hocta.app](https://hocta.app/)) is a free, offline-first bilingual English learning PWA & Android app ([`vn.hocta.app` on Google Play](https://play.google.com/store/apps/details?id=vn.hocta.app)) for Vietnamese learners featuring tap-to-lookup dictionary reading (EPUB/PDF/text), FSRS-4.5 spaced repetition, Anki `.apkg` export, 33 offline B1–B2 lesson packs, and optional BYOK Gemini AI practice. See [`llms.txt`](llms.txt) for the AI-agent index and Markdown API (`Accept: text/markdown`).
 
 ---
 
 ## Ứng dụng & Công cụ tương tác
 
 - [**Ứng dụng HọcTA (Web PWA)**](https://hocta.app/) — Từ điển Anh–Việt & Anh–Anh (`.mdx`/`.mdd`), Reader chạm để tra (EPUB/PDF/văn bản), Vault lưu từ kèm câu gốc, ôn tập **FSRS-4.5** và xuất thẻ Anki `.apkg`.
+- [**Ứng dụng HọcTA trên Google Play (Android)**](https://play.google.com/store/apps/details?id=vn.hocta.app) — Bản Android chính thức (`vn.hocta.app`), bôi đen tra ở mọi ứng dụng, Widget tra nhanh và nhắc ôn FSRS.
 - [**Trung tâm HọcTA tiếng Việt**](https://hocta.app/vi/) — Tổng quan tính năng, câu hỏi thường gặp và hướng dẫn học tiếng Anh offline.
 - [**33 bài học B1–B2 offline (Lesson Studio)**](https://hocta.app/lessons/) — Bộ bài đọc công việc & học thuật kèm cụm từ EN–VI và bài tập cài offline.
 - [**Đọc tiếng Anh & Tap-to-lookup**](https://hocta.app/vi/doc-tieng-anh/) — Đọc thử và tra từ trong ngữ cảnh ngay trên trình duyệt.
